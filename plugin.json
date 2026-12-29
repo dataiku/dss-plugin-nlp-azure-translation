@@ -11,9 +11,8 @@
     "supportLevel": "NOT_SUPPORTED",
     "url": "https://www.dataiku.com/product/plugins/nlp-azure-translation/",
     "tags": [
-      "Azure",
-      "Cloud",
-      "NLP"
+      "NLP",
+      "Azure"
     ]
   }
 }
